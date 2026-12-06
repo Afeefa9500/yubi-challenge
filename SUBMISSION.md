@@ -1,7 +1,7 @@
 # VoxGuard — Submission (Problem 4)
 
-Candidate Name: Shaik Afeefa Azmi
-Institution & Roll Identifier: VIT-AP, 23BCE9557
+Candidate Name: Shaik Afeefa Azmi<br>
+Institution & Roll Identifier: VIT-AP, 23BCE9557<br>
 GitHub Repository Link:
 
 **Scope disclosure:** only the audit core is built and verified (stdlib Python, SQLite, 50 tests, benchmarks). The FastAPI/Pydantic/SQLAlchemy API, React dashboard and Docker image are **not built or verified** (the authoring sandbox had no network or Docker).
