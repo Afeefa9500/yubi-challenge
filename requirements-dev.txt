@@ -1,0 +1,2 @@
+# Core has zero runtime dependencies (Python 3.12 stdlib only). Only the test runner is external.
+pytest==8.3.4

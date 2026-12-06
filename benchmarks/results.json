@@ -1,0 +1,809 @@
+{
+ "machine": {
+  "python": "3.12.3",
+  "cpus": 1,
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39"
+ },
+ "runs": [
+  {
+   "size": 100,
+   "workers": 1,
+   "chunk_size": 200,
+   "seed": 7,
+   "wall_seconds": 0.031,
+   "end_to_end_calls_per_sec": 3205.0,
+   "job": {
+    "job_id": "3004800c0ef24901ba5859df31f0609a",
+    "status": "completed",
+    "total": 100,
+    "processed": 100,
+    "duplicate": 0,
+    "invalid": 0,
+    "failed": 0
+   },
+   "engine_only_calls_per_sec_1thread": 6628.5,
+   "analysis_latency_ms": {
+    "avg": 0.1449,
+    "p50": 0.1399,
+    "p95": 0.2155,
+    "p99": 0.2954,
+    "max": 0.2954
+   },
+   "db_size_mb": 0.2,
+   "accuracy": {
+    "micro_policy_level": {
+     "precision": 1.0,
+     "recall": 0.9090909090909091,
+     "f1": 0.9523809523809523,
+     "tp": 40,
+     "fp": 0,
+     "fn": 4
+    },
+    "call_level_flagged_vs_clean": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "f1": 0.9333333333333333,
+     "tp": 28,
+     "fp": 0,
+     "fn": 4
+    },
+    "per_policy": {
+     "P001": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+     },
+     "P002": {
+      "precision": 1.0,
+      "recall": 0.5714285714285714,
+      "f1": 0.7272727272727273,
+      "tp": 4,
+      "fp": 0,
+      "fn": 3
+     },
+     "P003": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+     },
+     "P004": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0
+     },
+     "P005": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+     },
+     "P006": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+     },
+     "P007": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0
+     },
+     "P008": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "per_slice": {
+     "benign": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "customer_trap": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "multi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp": 0,
+      "fn": 0
+     },
+     "negation": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "paraphrase": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 4
+     },
+     "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 20,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   }
+  },
+  {
+   "size": 1000,
+   "workers": 1,
+   "chunk_size": 200,
+   "seed": 7,
+   "wall_seconds": 0.347,
+   "end_to_end_calls_per_sec": 2882.2,
+   "job": {
+    "job_id": "06c2b0fc12f04aa684ffad5c8042a414",
+    "status": "completed",
+    "total": 1000,
+    "processed": 1000,
+    "duplicate": 0,
+    "invalid": 0,
+    "failed": 0
+   },
+   "engine_only_calls_per_sec_1thread": 5060.7,
+   "analysis_latency_ms": {
+    "avg": 0.1836,
+    "p50": 0.1653,
+    "p95": 0.3284,
+    "p99": 0.435,
+    "max": 1.6817
+   },
+   "db_size_mb": 1.6,
+   "accuracy": {
+    "micro_policy_level": {
+     "precision": 1.0,
+     "recall": 0.9337349397590361,
+     "f1": 0.9657320872274142,
+     "tp": 465,
+     "fp": 0,
+     "fn": 33
+    },
+    "call_level_flagged_vs_clean": {
+     "precision": 1.0,
+     "recall": 0.9151670951156813,
+     "f1": 0.9557046979865772,
+     "tp": 356,
+     "fp": 0,
+     "fn": 33
+    },
+    "per_policy": {
+     "P001": {
+      "precision": 1.0,
+      "recall": 0.8607594936708861,
+      "f1": 0.9251700680272108,
+      "tp": 68,
+      "fp": 0,
+      "fn": 11
+     },
+     "P002": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "tp": 45,
+      "fp": 0,
+      "fn": 9
+     },
+     "P003": {
+      "precision": 1.0,
+      "recall": 0.864406779661017,
+      "f1": 0.9272727272727274,
+      "tp": 51,
+      "fp": 0,
+      "fn": 8
+     },
+     "P004": {
+      "precision": 1.0,
+      "recall": 0.9180327868852459,
+      "f1": 0.9572649572649572,
+      "tp": 56,
+      "fp": 0,
+      "fn": 5
+     },
+     "P005": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 55,
+      "fp": 0,
+      "fn": 0
+     },
+     "P006": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 67,
+      "fp": 0,
+      "fn": 0
+     },
+     "P007": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 65,
+      "fp": 0,
+      "fn": 0
+     },
+     "P008": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 58,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "per_slice": {
+     "benign": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "customer_trap": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "multi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 187,
+      "fp": 0,
+      "fn": 0
+     },
+     "negation": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "paraphrase": {
+      "precision": 1.0,
+      "recall": 0.15384615384615385,
+      "f1": 0.2666666666666667,
+      "tp": 6,
+      "fp": 0,
+      "fn": 33
+     },
+     "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 272,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   }
+  },
+  {
+   "size": 10000,
+   "workers": 1,
+   "chunk_size": 200,
+   "seed": 7,
+   "wall_seconds": 3.97,
+   "end_to_end_calls_per_sec": 2518.9,
+   "job": {
+    "job_id": "dcbd66e64e0945e4a3566597dfc8a324",
+    "status": "completed",
+    "total": 10000,
+    "processed": 10000,
+    "duplicate": 0,
+    "invalid": 0,
+    "failed": 0
+   },
+   "engine_only_calls_per_sec_1thread": 6494.8,
+   "analysis_latency_ms": {
+    "avg": 0.2117,
+    "p50": 0.1913,
+    "p95": 0.3741,
+    "p99": 0.4863,
+    "max": 18.6833
+   },
+   "db_size_mb": 15.3,
+   "accuracy": {
+    "micro_policy_level": {
+     "precision": 1.0,
+     "recall": 0.9416203335980937,
+     "f1": 0.9699325015340561,
+     "tp": 4742,
+     "fp": 0,
+     "fn": 294
+    },
+    "call_level_flagged_vs_clean": {
+     "precision": 1.0,
+     "recall": 0.924904214559387,
+     "f1": 0.9609872611464969,
+     "tp": 3621,
+     "fp": 0,
+     "fn": 294
+    },
+    "per_policy": {
+     "P001": {
+      "precision": 1.0,
+      "recall": 0.8759571209800919,
+      "f1": 0.9338775510204083,
+      "tp": 572,
+      "fp": 0,
+      "fn": 81
+     },
+     "P002": {
+      "precision": 1.0,
+      "recall": 0.8929110105580694,
+      "f1": 0.9434262948207172,
+      "tp": 592,
+      "fp": 0,
+      "fn": 71
+     },
+     "P003": {
+      "precision": 1.0,
+      "recall": 0.8765625,
+      "f1": 0.9342214820982515,
+      "tp": 561,
+      "fp": 0,
+      "fn": 79
+     },
+     "P004": {
+      "precision": 1.0,
+      "recall": 0.9054054054054054,
+      "f1": 0.950354609929078,
+      "tp": 603,
+      "fp": 0,
+      "fn": 63
+     },
+     "P005": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 578,
+      "fp": 0,
+      "fn": 0
+     },
+     "P006": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 632,
+      "fp": 0,
+      "fn": 0
+     },
+     "P007": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 516,
+      "fp": 0,
+      "fn": 0
+     },
+     "P008": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 688,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "per_slice": {
+     "benign": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "customer_trap": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "multi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1905,
+      "fp": 0,
+      "fn": 0
+     },
+     "negation": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "paraphrase": {
+      "precision": 1.0,
+      "recall": 0.19008264462809918,
+      "f1": 0.3194444444444444,
+      "tp": 69,
+      "fp": 0,
+      "fn": 294
+     },
+     "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2768,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   }
+  },
+  {
+   "size": 100000,
+   "workers": 1,
+   "chunk_size": 200,
+   "seed": 7,
+   "wall_seconds": 36.971,
+   "end_to_end_calls_per_sec": 2704.8,
+   "job": {
+    "job_id": "d667253c889d4793ab3ede02ed795da2",
+    "status": "completed",
+    "total": 100000,
+    "processed": 100000,
+    "duplicate": 0,
+    "invalid": 0,
+    "failed": 0
+   },
+   "engine_only_calls_per_sec_1thread": 6474.8,
+   "analysis_latency_ms": {
+    "avg": 0.1929,
+    "p50": 0.1634,
+    "p95": 0.3225,
+    "p99": 0.4418,
+    "max": 232.1173
+   },
+   "db_size_mb": 153.6,
+   "accuracy": {
+    "micro_policy_level": {
+     "precision": 1.0,
+     "recall": 0.9388092505786474,
+     "f1": 0.9684390048154093,
+     "tp": 48267,
+     "fp": 0,
+     "fn": 3146
+    },
+    "call_level_flagged_vs_clean": {
+     "precision": 1.0,
+     "recall": 0.9213873410130188,
+     "f1": 0.9590854705300941,
+     "tp": 36873,
+     "fp": 0,
+     "fn": 3146
+    },
+    "per_policy": {
+     "P001": {
+      "precision": 1.0,
+      "recall": 0.8834823391470028,
+      "f1": 0.9381371099525329,
+      "tp": 6028,
+      "fp": 0,
+      "fn": 795
+     },
+     "P002": {
+      "precision": 1.0,
+      "recall": 0.8842842550707719,
+      "f1": 0.9385890188182452,
+      "tp": 6060,
+      "fp": 0,
+      "fn": 793
+     },
+     "P003": {
+      "precision": 1.0,
+      "recall": 0.8784991939029753,
+      "f1": 0.9353202777561053,
+      "tp": 5994,
+      "fp": 0,
+      "fn": 829
+     },
+     "P004": {
+      "precision": 1.0,
+      "recall": 0.8925254312251216,
+      "f1": 0.9432110306146296,
+      "tp": 6054,
+      "fp": 0,
+      "fn": 729
+     },
+     "P005": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 6014,
+      "fp": 0,
+      "fn": 0
+     },
+     "P006": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5992,
+      "fp": 0,
+      "fn": 0
+     },
+     "P007": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 5282,
+      "fp": 0,
+      "fn": 0
+     },
+     "P008": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 6843,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "per_slice": {
+     "benign": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "customer_trap": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "multi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 19390,
+      "fp": 0,
+      "fn": 0
+     },
+     "negation": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "paraphrase": {
+      "precision": 1.0,
+      "recall": 0.20835430296930046,
+      "f1": 0.34485630987088717,
+      "tp": 828,
+      "fp": 0,
+      "fn": 3146
+     },
+     "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 28049,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   }
+  },
+  {
+   "size": 10000,
+   "workers": 4,
+   "chunk_size": 200,
+   "seed": 7,
+   "wall_seconds": 3.427,
+   "end_to_end_calls_per_sec": 2918.4,
+   "job": {
+    "job_id": "b20b62b9df944c119ff1eaca233ca1a2",
+    "status": "completed",
+    "total": 10000,
+    "processed": 10000,
+    "duplicate": 0,
+    "invalid": 0,
+    "failed": 0
+   },
+   "engine_only_calls_per_sec_1thread": 6676.0,
+   "analysis_latency_ms": {
+    "avg": 0.4251,
+    "p50": 0.1616,
+    "p95": 0.3399,
+    "p99": 11.7441,
+    "max": 31.5865
+   },
+   "db_size_mb": 15.3,
+   "accuracy": {
+    "micro_policy_level": {
+     "precision": 1.0,
+     "recall": 0.9416203335980937,
+     "f1": 0.9699325015340561,
+     "tp": 4742,
+     "fp": 0,
+     "fn": 294
+    },
+    "call_level_flagged_vs_clean": {
+     "precision": 1.0,
+     "recall": 0.924904214559387,
+     "f1": 0.9609872611464969,
+     "tp": 3621,
+     "fp": 0,
+     "fn": 294
+    },
+    "per_policy": {
+     "P001": {
+      "precision": 1.0,
+      "recall": 0.8759571209800919,
+      "f1": 0.9338775510204083,
+      "tp": 572,
+      "fp": 0,
+      "fn": 81
+     },
+     "P002": {
+      "precision": 1.0,
+      "recall": 0.8929110105580694,
+      "f1": 0.9434262948207172,
+      "tp": 592,
+      "fp": 0,
+      "fn": 71
+     },
+     "P003": {
+      "precision": 1.0,
+      "recall": 0.8765625,
+      "f1": 0.9342214820982515,
+      "tp": 561,
+      "fp": 0,
+      "fn": 79
+     },
+     "P004": {
+      "precision": 1.0,
+      "recall": 0.9054054054054054,
+      "f1": 0.950354609929078,
+      "tp": 603,
+      "fp": 0,
+      "fn": 63
+     },
+     "P005": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 578,
+      "fp": 0,
+      "fn": 0
+     },
+     "P006": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 632,
+      "fp": 0,
+      "fn": 0
+     },
+     "P007": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 516,
+      "fp": 0,
+      "fn": 0
+     },
+     "P008": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 688,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "per_slice": {
+     "benign": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "customer_trap": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "multi": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1905,
+      "fp": 0,
+      "fn": 0
+     },
+     "negation": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+     },
+     "paraphrase": {
+      "precision": 1.0,
+      "recall": 0.19008264462809918,
+      "f1": 0.3194444444444444,
+      "tp": 69,
+      "fp": 0,
+      "fn": 294
+     },
+     "violation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2768,
+      "fp": 0,
+      "fn": 0
+     }
+    }
+   }
+  }
+ ]
+}
